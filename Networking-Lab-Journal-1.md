@@ -1,0 +1,1 @@
+This lab taught us how to use the Command Prompt in Windows to use commands like ping, tracertm getmac, hostname, netstat, and ipconfig. I had no issues executing these commands. 
